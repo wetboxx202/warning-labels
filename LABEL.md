@@ -1,3 +1,3 @@
 # Machine-Written Warning Labels
 
-WARNING: This human will say 'just fix it', then blame the machine for fixing exactly what was asked.
+WARNING: This human will ask the AI to just fix it, then blame the AI for fixing it.
